@@ -74,11 +74,13 @@ int BuscarProducto(char nombreproducto[10][50], float precioproducto[10], int co
         while (nombreproducto[i][j] == productoBuscar[j] && nombreproducto[i][j] != '\0' && productoBuscar[j] != '\0') {
             j++;
         }
-        // Si ambas cadenas son iguales (llegamos al final de ambas)
+        // Si ambas cadenas son iguales
         if (nombreproducto[i][j] == '\0' && productoBuscar[j] == '\0') {
             printf("El producto %s tiene un precio de %.2f\n", nombreproducto[i], precioproducto[i]);
             return 0;  // Producto encontrado
         }
     }
-    return -1;  // Producto no encontrado
+    printf("Producto no encontrado\n");
+    return -1;  
 }
+
